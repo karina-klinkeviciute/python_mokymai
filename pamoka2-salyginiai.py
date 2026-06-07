@@ -12,13 +12,16 @@ noriu_daikto = input("Ar norite daikto? ")
 # paverčiam į skaičius ir sumuojam
 suma = float(kaina) * int(kiekis)
 
-print(f"jūsų pasirinkto daikto kaina: {kaina}. Pasirinktas kiekis: {kiekis}. Bendra suma: {suma}")
+print(
+    f"jūsų pasirinkto daikto kaina: {kaina}. Pasirinktas kiekis: {kiekis}. Bendra suma: {suma}"
+)
 
-if (float(pinigai_gryni) >= suma or float(pinigai_kortelej) >= suma) and noriu_daikto == "taip":
+if (
+    float(pinigai_gryni) >= suma or float(pinigai_kortelej) >= suma
+) and noriu_daikto == "taip":
     print("nusipirkti galit")
 else:
     print("pinigų nepakanka")
-
 
 
 # skaicius = int(input("Įveskite skaičių "))
@@ -43,7 +46,6 @@ else:
 # if a >= 0 and b >= 0:
 #     print("įvesta teisingai")
 #
-
 
 
 # todo: or, and etc

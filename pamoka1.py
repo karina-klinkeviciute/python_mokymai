@@ -1,4 +1,3 @@
-
 # str tipo kintamasis
 pasisveikinimas = "Labas Pasauli!"
 
@@ -17,6 +16,8 @@ c = a + b
 
 print(c)
 
+print(type(c))
+
 # nesuderinami kintamųjų tipai
 # d = a + pasisveikinimas
 
@@ -26,21 +27,36 @@ print(c)
 
 # print(greeting)
 
-kaina = input("Įveskite kainą: ")
-
-kiekis = input("Įveskite kiekį: ")
-
-suma = float(kaina) * int(kiekis)
-
-print("jūsų pasirinkto daikto kaina: " + str(kaina) + ". Pasirinktas kiekis: " + kiekis + ". Bendra suma: " + str(suma))
-
-print(f"jūsų pasirinkto daikto kaina: {kaina}. Pasirinktas kiekis: {kiekis}. Bendra suma: {suma}")
-
-print("jūsų pasirinkto daikto kaina: {}, Pasirinktas kiekis: {}. Bendra suma: {}".format(kaina, kiekis, suma))
-
-print(f"jūsų pasirinkto daikto kaina: %s, Pasirinktas kiekis: %s, Bendra suma: %f" % (kaina, kiekis, suma))
-
-a = 5,8
-
-print(a)
-
+# kaina = input("Įveskite kainą: ")
+#
+# kiekis = input("Įveskite kiekį: ")
+#
+# suma = float(kaina) * int(kiekis)
+#
+# print(
+#     "jūsų pasirinkto daikto kaina: "
+#     + str(kaina)
+#     + ". Pasirinktas kiekis: "
+#     + kiekis
+#     + ". Bendra suma: "
+#     + str(suma)
+# )
+#
+# print(
+#     f"jūsų pasirinkto daikto kaina: {kaina}. Pasirinktas kiekis: {kiekis}. Bendra suma: {suma}"
+# )
+#
+# print(
+#     "jūsų pasirinkto daikto kaina: {}, Pasirinktas kiekis: {}. Bendra suma: {}".format(
+#         kaina, kiekis, suma
+#     )
+# )
+#
+# print(
+#     "jūsų pasirinkto daikto kaina: %s, Pasirinktas kiekis: %s, Bendra suma: %f"
+#     % (kaina, kiekis, suma)
+# )
+#
+# a = 5, 8
+#
+# print(a)

@@ -4,11 +4,11 @@ sarasas_eiluciu = ["labas", "grazi", "diena", "šiandien", "rytoj irgi"]
 
 sarasas_maisytas = ["labas", 123, 0.1, ["zodis", 2]]
 
-print (sarasas)
+print(sarasas)
 
-print (sarasas[1])
+print(sarasas[1])
 
-print (sarasas_eiluciu[-1])
+print(sarasas_eiluciu[-1])
 
 ilgis = len(sarasas_eiluciu)
 
@@ -54,4 +54,3 @@ a = input("įvesk žodį")
 
 if a in sarasas_eiluciu:
     print("žodis yra sąraše")
-
