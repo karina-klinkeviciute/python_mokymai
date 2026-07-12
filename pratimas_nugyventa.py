@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetime import datetime, time
 
 gimimo_data = datetime(1979, 7, 29)
 
@@ -18,3 +18,4 @@ nugyventa = gimimo_data - datetime.now()
 print(nugyventa.days)
 print(nugyventa.seconds)
 
+5/2 2 1
